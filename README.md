@@ -4,7 +4,7 @@ Highway Rush is a 2D arcade highway racing game developed using Python and Pygam
 
 ## Game
 
-![Highway Rush Game Screenshot](screenshots/download.png)
+![Highway Rush Game Screenshot](download.png)
 
 ## Features
 
