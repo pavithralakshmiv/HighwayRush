@@ -78,8 +78,16 @@ HighwayRush/
 └── Other Python Files
 ```
 
-## Author
+👩‍💻 Developer
 
 Pavithra Lakshmi V
+
+GitHub: @pavithralakshmiv
+
+📌 Project
+
+Highway Rush is a personal game development project created to explore Python programming, game logic, collision detection, and interactive gameplay using Pygame CE.
+
+⭐ If you like this project, consider giving it a star!
 
 
