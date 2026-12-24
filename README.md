@@ -28,7 +28,7 @@ Highway Rush is a 2D arcade highway racing game developed using Python and Pygam
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/HighwayRush.git
+git clone https://github.com/pavithralakshmiv/HighwayRush.git
 ```
 
 Navigate to the project folder:
