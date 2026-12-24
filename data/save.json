@@ -1,0 +1,19 @@
+{
+  "coins": 56,
+  "high_score": 1541,
+  "best_distance": 1.04,
+  "scores": [
+    1541,
+    144
+  ],
+  "owned": [
+    0
+  ],
+  "selected": 0,
+  "upgrades": {},
+  "completed": [],
+  "music": 0.4,
+  "sfx": 0.6,
+  "env": 0,
+  "mode": "Endless"
+}
